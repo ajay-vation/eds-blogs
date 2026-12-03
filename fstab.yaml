@@ -1,10 +1,6 @@
 mountpoints:
   /:
-<<<<<<< HEAD
     url: 'https://author-p127270-e1713202.adobeaemcloud.com/bin/franklin.delivery/ajay-vation/eds-blogs/main'
-=======
-    url: 'https://author-p127270-e1713202.adobeaemcloud.com/bin/franklin.delivery/AjayVation/eds-blogs/main'
->>>>>>> 7677753e6c8895d30e545e6674600386ccb09a38
     type: 'markup'
     suffix: '.html'
 permissions:
