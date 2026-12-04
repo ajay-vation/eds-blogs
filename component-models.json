@@ -289,6 +289,12 @@
     "id": "carousel-item",
     "fields": [
       {
+        "component": "reference",
+        "name": "image",
+        "label": "Slide Image",
+        "valueType": "string"
+      },
+      {
         "component": "text",
         "name": "title",
         "label": "Slide Title",
@@ -298,18 +304,6 @@
         "component": "text",
         "name": "description",
         "label": "Slide Description",
-        "valueType": "string"
-      },
-      {
-        "component": "reference",
-        "name": "image",
-        "label": "Slide Image",
-        "valueType": "string"
-      },
-      {
-        "component": "text",
-        "name": "ctaText",
-        "label": "Button Text",
         "valueType": "string"
       },
       {
